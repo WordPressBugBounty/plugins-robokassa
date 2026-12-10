@@ -2,7 +2,7 @@
 Tags: robokassa payment gateway, robokassa, robokassa woocommerce, ecommerce, payment gateway
 Requires at least: 5.7
 Tested up to: 7.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -122,6 +122,9 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 2. `/assets/images/screenshot-2.png`
 
 == Changelog ==
+= 2.0.1 =
+* исправлен ошибочный отказ при подтверждении оплаты после пересоздания строк заказа WooCommerce без изменения его состава и суммы
+
 = 2.0.0 =
 * обновлена панель настроек Robokassa
 * улучшена совместимость с HPOS, классическим и блочным оформлением заказа
